@@ -8,6 +8,12 @@ This repository is a reproducible Python/SAS workflow integrating 2024 BRFSS and
 data. It is a decision-science and model-risk project—not a trading strategy, clinical tool,
 causal analysis, or validated company sales forecast.
 
+## Download the Excel model
+
+[Download CRC Patient Forecast Model v1.0.0](https://github.com/YaoChen29/crc-screening-forecast-and-model-risk/releases/download/v1.0.0/CRC_Patient_Forecast_Model_v1.0.0.xlsx)
+
+The downloadable workbook contains the 2027–2032 dynamic stock-flow forecast, scenario assumptions, state prioritization, source references, and embedded QA checks.
+
 ![Input-uncertainty fan chart](results/figures/forecast_fan_chart.svg)
 
 ## Results in 60 seconds
