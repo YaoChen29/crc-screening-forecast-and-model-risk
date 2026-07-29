@@ -1,0 +1,17 @@
+check,status,detail
+observed_gap_control,PASS,35709299
+excel_parity_base_2027,PASS,315964.903387
+excel_parity_base_2032,PASS,2337734.487564
+downside_total_identity,PASS,total tests = first-time + repeat
+downside_stock_conservation,PASS,beginning + inflows - exits - first-time = ending
+downside_bounds,PASS,nonnegative stock and follow-up <= positives <= tests
+base_total_identity,PASS,total tests = first-time + repeat
+base_stock_conservation,PASS,beginning + inflows - exits - first-time = ending
+base_bounds,PASS,nonnegative stock and follow-up <= positives <= tests
+upside_total_identity,PASS,total tests = first-time + repeat
+upside_stock_conservation,PASS,beginning + inflows - exits - first-time = ending
+upside_bounds,PASS,nonnegative stock and follow-up <= positives <= tests
+state_age_unique_keys,PASS,153
+tennessee_missing_not_zero,PASS,TN rows=3
+ranking_top5_parity,PASS,"['CA', 'TX', 'FL', 'NY', 'PA']"
+target_and_state_leakage,PASS,denylist clear

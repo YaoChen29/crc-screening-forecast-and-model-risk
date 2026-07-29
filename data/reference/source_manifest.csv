@@ -1,0 +1,9 @@
+source_id,source_name,source_type,official_url,local_sha256,model_use,observed_or_assumed
+S01,2024 Census civilian population by single year of age and sex,Census dataset,https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/asrh/sc-est2024-agesex-civ.csv,46e3881e3bcfa92a58d595ddde127e12cba556235c2afee2b72bcb7f02d5f73d,Population denominator and cohort-shift proxy,observed/proxy
+S02,2024 BRFSS combined landline and cellular survey,CDC survey microdata,https://www.cdc.gov/brfss/annual_data/2024/files/LLCP2024XPT.zip,d33de91a584e866f657d29b1d5b51b5672467286ed22d021e36ee3c7b4d712a4,Screening gap and access estimates,observed
+S03,Shield FDA approval and labeling,FDA regulatory,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230009C.pdf,,Intended-use constraints,observed
+S04,Medicare national coverage analysis,CMS coverage,https://www.cms.gov/medicare-coverage-database/view/ncacal-decision-memo.aspx?NCAId=319,,Coverage and three-year interval,observed
+S05,Guardant Health FY2025 results,SEC filing,https://www.sec.gov/Archives/edgar/data/1576280/000157628026000012/gh-12312025xexhibit991.htm,,2025 completed tests,reported actual
+S06,Guardant Health Q1 2026 results and guidance,SEC filing,https://www.sec.gov/Archives/edgar/data/1576280/000157628026000024/gh-03312026xexhibit991.htm,,2026 volume guidance,company guidance
+S09,Guardant Health FY2025 annual report,SEC filing,https://www.sec.gov/Archives/edgar/data/1576280/000157628026000013/gh-20251231.htm,,Q4 2024 completed tests,reported actual
+

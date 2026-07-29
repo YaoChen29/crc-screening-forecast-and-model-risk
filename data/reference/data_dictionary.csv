@@ -1,0 +1,14 @@
+field,table,type,unit,definition,source_id
+state_abbr,state_age_funnel_2024,string,USPS abbreviation,State identifier,S01/S02
+age_segment,state_age_funnel_2024,category,years,45-49; 50-64; or 65-75,S02
+census_population_2024,state_age_funnel_2024,integer,people,2024 civilian population,S01
+gap_rate,state_age_funnel_2024,float,proportion,Survey-design estimated screening-gap rate,S02
+gap_se,state_age_funnel_2024,float,proportion,Survey-design standard error,S02
+screening_gap_population_base,state_age_funnel_2024,integer,people,Census population multiplied by BRFSS gap rate,S01/S02
+opportunity,state_ranking_features,float,0-100,Gap population scaled to the maximum state,S01/S02
+medicare_access,state_ranking_features,float,0-100,Share of gap population age 65-75,S01/S02
+provider_reach,state_ranking_features,float,0-100,Provider plus annual-checkup access proxy,S02
+commercial_mix,state_ranking_features,float,0-100,Share of gap population age 45-64,S01/S02
+followup_readiness,state_ranking_features,float,0-100,CMS colonoscopy utilization proxy scaled to maximum,CMS public utilization
+evidence,state_ranking_features,float,0-100,100 for prespecified reliable survey estimates,S02
+

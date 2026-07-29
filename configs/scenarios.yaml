@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": "v1.0.0",
+    "forecast_years": [2027, 2028, 2029, 2030, 2031, 2032],
+    "units": {"rates": "proportion", "population": "people", "tests": "completed tests"}
+  },
+  "observed": {
+    "census_population_45_75_tn_excluded": {"value": 118010266, "unit": "people", "source_id": "S01", "type": "observed"},
+    "census_standardized_gap_people": {"value": 35709299, "unit": "people", "source_id": "S02", "type": "derived_observed"},
+    "census_standardized_gap_rate": {"value": 0.3025948522139591, "unit": "proportion", "source_id": "S02", "type": "derived_observed"},
+    "brfss_design_gap_rate": {"value": 0.297471, "se": 0.002339, "lcl": 0.292887, "ucl": 0.302055, "unit": "proportion", "source_id": "S02", "type": "survey_estimate"},
+    "age_45_49_gap_rate": {"value": 0.5755180713514315, "se": 0.0045, "unit": "proportion", "source_id": "S02", "type": "derived_observed"},
+    "age_65_75_gap_rate": {"value": 0.16865736765652348, "se": 0.0025, "unit": "proportion", "source_id": "S02", "type": "derived_observed"},
+    "completed_tests_2024_q4": {"value": 6400, "unit": "tests", "source_id": "S09", "type": "reported_actual"},
+    "completed_tests_2025": {"value": 87000, "unit": "tests", "source_id": "S05", "type": "reported_actual"},
+    "guidance_2026_low": {"value": 230000, "unit": "tests", "source_id": "S06", "type": "company_guidance"},
+    "guidance_2026_mid": {"value": 237500, "unit": "tests", "source_id": "S06", "type": "company_guidance"},
+    "guidance_2026_high": {"value": 245000, "unit": "tests", "source_id": "S06", "type": "company_guidance"},
+    "entrant_population": {"values": [4405557, 4421545, 4367225, 4464396, 4473634, 4472292], "unit": "people", "source_id": "S01", "type": "cohort_shift_proxy"},
+    "age_out_population": {"values": [2964024, 3134320, 3277585, 3437443, 3581019, 3680226], "unit": "people", "source_id": "S01", "type": "cohort_shift_proxy"}
+  },
+  "scenarios": {
+    "downside": {"average_risk": 0.80, "clinical_share": 0.60, "coverage_2027": 0.45, "coverage_ramp": 0.03, "coverage_cap": 0.60, "provider_reach": 0.5999, "penetration_2027": 0.015, "penetration_ramp": 0.01, "penetration_cap": 0.07, "completion": 0.85, "positive_rate": 0.08, "followup_rate": 0.50, "lapse_rate": 0.02, "other_screen_exit": 0.08, "repeat_retention": 0.70},
+    "base": {"average_risk": 0.90, "clinical_share": 0.75, "coverage_2027": 0.60, "coverage_ramp": 0.05, "coverage_cap": 0.85, "provider_reach": 0.64, "penetration_2027": 0.035, "penetration_ramp": 0.02, "penetration_cap": 0.12, "completion": 0.90, "positive_rate": 0.10, "followup_rate": 0.65, "lapse_rate": 0.03, "other_screen_exit": 0.06, "repeat_retention": 0.80},
+    "upside": {"average_risk": 0.95, "clinical_share": 0.85, "coverage_2027": 0.75, "coverage_ramp": 0.05, "coverage_cap": 0.95, "provider_reach": 0.6801, "penetration_2027": 0.05, "penetration_ramp": 0.03, "penetration_cap": 0.20, "completion": 0.93, "positive_rate": 0.12, "followup_rate": 0.80, "lapse_rate": 0.04, "other_screen_exit": 0.04, "repeat_retention": 0.90}
+  },
+  "guidance_calibration": {"enabled_for": "downside_2027_only", "floor_fraction": 0.85, "source_id": "A016", "type": "illustrative_assumption"},
+  "ranking_weights": {"opportunity": 0.40, "medicare_access": 0.20, "provider_reach": 0.20, "commercial_mix": 0.10, "followup_readiness": 0.05, "evidence": 0.05}
+}
+

@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: pip install -e ".[benchmark,dev]"
+      - run: make demo
+      - run: make test
+      - name: Public-repo safety scan
+        run: |
+          ! grep -R -n -E '/Users/|/home/u[0-9]+|BEGIN (RSA|OPENSSH) PRIVATE KEY|@columbia.edu|~\$' --exclude=ci.yml --exclude-dir=.git .
+          test -z "$(find . -type f -size +50M -not -path './.git/*')"

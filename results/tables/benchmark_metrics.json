@@ -1,0 +1,345 @@
+{
+  "research_question": "Do access-related variables improve out-of-state prediction of CRC screening gaps beyond a prevalence-only baseline?",
+  "rows": 223617,
+  "data_controls": {
+    "raw_rows": 457670,
+    "cohort_rows": 243277,
+    "valid_outcome_rows": 223617
+  },
+  "tennessee_valid_outcomes": 0,
+  "states": 50,
+  "folds": 5,
+  "state_grouping_verified": true,
+  "features": [
+    "_AGE80",
+    "has_provider",
+    "checkup_12m",
+    "cost_barrier",
+    "insured_any",
+    "payer_group",
+    "income_group",
+    "education_group"
+  ],
+  "metrics": {
+    "prevalence_only": {
+      "weighted_roc_auc": 0.4849634168354414,
+      "weighted_pr_auc": 0.28959928461501167,
+      "weighted_brier": 0.20906618379619574,
+      "weighted_log_loss": 0.60890807561952,
+      "calibration": [
+        {
+          "predicted": 0.29209549506367033,
+          "observed": 0.2660968531785617
+        },
+        {
+          "predicted": 0.2957156715601654,
+          "observed": 0.26401925922653885
+        },
+        {
+          "predicted": 0.29865186333026833,
+          "observed": 0.2604764542936288
+        },
+        {
+          "predicted": 0.2987869843726782,
+          "observed": 0.2655282250929039
+        },
+        {
+          "predicted": 0.30103411498438687,
+          "observed": 0.2573862730358322
+        }
+      ]
+    },
+    "regularized_logistic": {
+      "weighted_roc_auc": 0.7488574183879976,
+      "weighted_pr_auc": 0.6009552863184615,
+      "weighted_brier": 0.1698988125160965,
+      "weighted_log_loss": 0.5177683298895809,
+      "calibration": [
+        {
+          "predicted": 0.07808971145624019,
+          "observed": 0.11234799713876967
+        },
+        {
+          "predicted": 0.10222686209913512,
+          "observed": 0.11965467883342279
+        },
+        {
+          "predicted": 0.12539323683341072,
+          "observed": 0.13344044271879324
+        },
+        {
+          "predicted": 0.1521290238733136,
+          "observed": 0.1482625828407666
+        },
+        {
+          "predicted": 0.18529018952179055,
+          "observed": 0.1624955468471678
+        },
+        {
+          "predicted": 0.22640578312837312,
+          "observed": 0.19064311716327356
+        },
+        {
+          "predicted": 0.2763541194667555,
+          "observed": 0.24714930912668245
+        },
+        {
+          "predicted": 0.33933610774122575,
+          "observed": 0.34455773186655936
+        },
+        {
+          "predicted": 0.43389824641401864,
+          "observed": 0.468783542039356
+        },
+        {
+          "predicted": 0.6910104552409337,
+          "observed": 0.7000268312315535
+        }
+      ]
+    },
+    "fixed_hist_gradient_boosting": {
+      "weighted_roc_auc": 0.7619563787644805,
+      "weighted_pr_auc": 0.6133360305645095,
+      "weighted_brier": 0.16633390460423306,
+      "weighted_log_loss": 0.5077950809300014,
+      "calibration": [
+        {
+          "predicted": 0.08917448953644648,
+          "observed": 0.08353552859618718
+        },
+        {
+          "predicted": 0.10740999567619755,
+          "observed": 0.10399445855460633
+        },
+        {
+          "predicted": 0.12603245226397125,
+          "observed": 0.12261435593145287
+        },
+        {
+          "predicted": 0.14367300859887427,
+          "observed": 0.14274740171712608
+        },
+        {
+          "predicted": 0.17043297790280384,
+          "observed": 0.17495865182602477
+        },
+        {
+          "predicted": 0.20550651346856677,
+          "observed": 0.21098007683373537
+        },
+        {
+          "predicted": 0.25781096123774083,
+          "observed": 0.26243898069774735
+        },
+        {
+          "predicted": 0.342873518264149,
+          "observed": 0.3445351898960146
+        },
+        {
+          "predicted": 0.4685688315687615,
+          "observed": 0.4662573937981717
+        },
+        {
+          "predicted": 0.7184858891381269,
+          "observed": 0.7163685152057245
+        }
+      ]
+    }
+  },
+  "subgroup_performance": {
+    "age": {
+      "45-49": {
+        "prevalence_only": {
+          "n": 26645,
+          "weighted_roc_auc": 0.4995917380220911,
+          "weighted_brier": 0.3227984355569227
+        },
+        "regularized_logistic": {
+          "n": 26645,
+          "weighted_roc_auc": 0.6834491618212201,
+          "weighted_brier": 0.22425152927769929
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 26645,
+          "weighted_roc_auc": 0.6978378269772985,
+          "weighted_brier": 0.2154736927130645
+        }
+      },
+      "50-64": {
+        "prevalence_only": {
+          "n": 103070,
+          "weighted_roc_auc": 0.4829923411739239,
+          "weighted_brier": 0.20838025000978877
+        },
+        "regularized_logistic": {
+          "n": 103070,
+          "weighted_roc_auc": 0.7182472911522332,
+          "weighted_brier": 0.17812904668261187
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 103070,
+          "weighted_roc_auc": 0.7281031295221183,
+          "weighted_brier": 0.1754047517313381
+        }
+      },
+      "65-75": {
+        "prevalence_only": {
+          "n": 93902,
+          "weighted_roc_auc": 0.4879435185161556,
+          "weighted_brier": 0.1565236491789375
+        },
+        "regularized_logistic": {
+          "n": 93902,
+          "weighted_roc_auc": 0.6409798498790618,
+          "weighted_brier": 0.13092960691188302
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 93902,
+          "weighted_roc_auc": 0.674709291861725,
+          "weighted_brier": 0.12846259720109768
+        }
+      }
+    },
+    "race": {
+      "1": {
+        "prevalence_only": {
+          "n": 173923,
+          "weighted_roc_auc": 0.5014564699138062,
+          "weighted_brier": 0.1930803893738108
+        },
+        "regularized_logistic": {
+          "n": 173923,
+          "weighted_roc_auc": 0.7379851940098405,
+          "weighted_brier": 0.15955220632934164
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 173923,
+          "weighted_roc_auc": 0.7521044365249236,
+          "weighted_brier": 0.156381883118775
+        }
+      },
+      "2": {
+        "prevalence_only": {
+          "n": 16777,
+          "weighted_roc_auc": 0.5017619521322669,
+          "weighted_brier": 0.1992124947295707
+        },
+        "regularized_logistic": {
+          "n": 16777,
+          "weighted_roc_auc": 0.7391732485309987,
+          "weighted_brier": 0.16664276670780417
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 16777,
+          "weighted_roc_auc": 0.7535696863180896,
+          "weighted_brier": 0.16233778572684535
+        }
+      },
+      "3": {
+        "prevalence_only": {
+          "n": 9515,
+          "weighted_roc_auc": 0.499786599291066,
+          "weighted_brier": 0.2406550636313442
+        },
+        "regularized_logistic": {
+          "n": 9515,
+          "weighted_roc_auc": 0.7257969603468963,
+          "weighted_brier": 0.2005091340837457
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 9515,
+          "weighted_roc_auc": 0.7383015397507268,
+          "weighted_brier": 0.19693287999844564
+        }
+      },
+      "4": {
+        "prevalence_only": {
+          "n": 4332,
+          "weighted_roc_auc": 0.5034237769132663,
+          "weighted_brier": 0.22034378226940673
+        },
+        "regularized_logistic": {
+          "n": 4332,
+          "weighted_roc_auc": 0.7344283400356817,
+          "weighted_brier": 0.18427692367007675
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 4332,
+          "weighted_roc_auc": 0.7393401853183806,
+          "weighted_brier": 0.18171190621313385
+        }
+      },
+      "5": {
+        "prevalence_only": {
+          "n": 14894,
+          "weighted_roc_auc": 0.494433055250221,
+          "weighted_brier": 0.262492396040917
+        },
+        "regularized_logistic": {
+          "n": 14894,
+          "weighted_roc_auc": 0.7561808894673885,
+          "weighted_brier": 0.19657737275453716
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 14894,
+          "weighted_roc_auc": 0.7645454779057133,
+          "weighted_brier": 0.1929326617033702
+        }
+      },
+      "9": {
+        "prevalence_only": {
+          "n": 4176,
+          "weighted_roc_auc": 0.5004952369071538,
+          "weighted_brier": 0.2545180265462852
+        },
+        "regularized_logistic": {
+          "n": 4176,
+          "weighted_roc_auc": 0.7528349993716412,
+          "weighted_brier": 0.19476023093717548
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 4176,
+          "weighted_roc_auc": 0.7826547801110609,
+          "weighted_brier": 0.18258735297208303
+        }
+      }
+    },
+    "sex": {
+      "1": {
+        "prevalence_only": {
+          "n": 105034,
+          "weighted_roc_auc": 0.4835336463029273,
+          "weighted_brier": 0.21663120747134856
+        },
+        "regularized_logistic": {
+          "n": 105034,
+          "weighted_roc_auc": 0.7667720527098897,
+          "weighted_brier": 0.16937280240045233
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 105034,
+          "weighted_roc_auc": 0.7810840910939858,
+          "weighted_brier": 0.16512321017311052
+        }
+      },
+      "2": {
+        "prevalence_only": {
+          "n": 118583,
+          "weighted_roc_auc": 0.486560774261539,
+          "weighted_brier": 0.20176233741468683
+        },
+        "regularized_logistic": {
+          "n": 118583,
+          "weighted_roc_auc": 0.7289548567889149,
+          "weighted_brier": 0.1704066624904995
+        },
+        "fixed_hist_gradient_boosting": {
+          "n": 118583,
+          "weighted_roc_auc": 0.7408438241674196,
+          "weighted_brier": 0.1675028006341174
+        }
+      }
+    }
+  },
+  "interpretation": "Predictive benchmark only; not causal and not a survey-design prevalence estimate."
+}
